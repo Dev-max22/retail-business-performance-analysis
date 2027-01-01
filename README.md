@@ -39,7 +39,7 @@ The raw file has 1,212 rows and 15 columns. The cleaned file has 1,192 rows and 
 
 ## Tools Used
 
-Python, Pandas, NumPy, Matplotlib, Seaborn and Jupyter Notebook.
+Python, Pandas, Matplotlib, Seaborn and Jupyter Notebook.
 
 ## Data Cleaning
 
